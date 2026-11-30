@@ -434,13 +434,13 @@
       "url": "https://web.quartr.com/link/companies/6273/events/776648/report?rp=1"
     },
     {
-      "id": "710669",
-      "title": "Nedap - Q3 2026",
-      "date": "2026-12-04",
-      "start": "2026-12-04T00:00:00.000Z",
+      "id": "673392",
+      "title": "Datalogic - Q3 2026",
+      "date": "2026-12-07",
+      "start": "2026-12-07T00:00:00.000Z",
       "end": null,
       "all_day": true,
-      "url": "https://web.quartr.com/link/companies/14699/events/710669/report?rp=1"
+      "url": "https://web.quartr.com/link/companies/16569/events/673392/report?rp=1"
     },
     {
       "id": "739392",
@@ -450,15 +450,6 @@
       "end": "2026-12-01T23:00:00.000Z",
       "all_day": false,
       "url": "https://web.quartr.com/link/companies/3870/events/739392"
-    },
-    {
-      "id": "673392",
-      "title": "Datalogic - Q3 2026",
-      "date": "2026-11-30",
-      "start": "2026-11-30T00:00:00.000Z",
-      "end": null,
-      "all_day": true,
-      "url": "https://web.quartr.com/link/companies/16569/events/673392/report?rp=1"
     },
     {
       "id": "742337",
@@ -648,33 +639,6 @@
       "end": "2026-11-02T07:00:00.000Z",
       "all_day": false,
       "url": "https://web.quartr.com/link/companies/16322/events/719339/report?rp=1"
-    },
-    {
-      "id": "706984",
-      "title": "Panasonic - Q2 2027",
-      "date": "2026-10-30",
-      "start": "2026-10-30T06:30:00.000Z",
-      "end": "2026-10-30T07:30:00.000Z",
-      "all_day": false,
-      "url": "https://web.quartr.com/link/companies/4799/events/706984"
-    },
-    {
-      "id": "720308",
-      "title": "Amazon - Q3 2026",
-      "date": "2026-10-29",
-      "start": "2026-10-29T21:00:00.000Z",
-      "end": "2026-10-29T22:00:00.000Z",
-      "all_day": false,
-      "url": "https://web.quartr.com/link/companies/4762/events/720308"
-    },
-    {
-      "id": "714456",
-      "title": "Avery Dennison - Q3 2026",
-      "date": "2026-10-29",
-      "start": "2026-10-29T15:00:00.000Z",
-      "end": "2026-10-29T16:00:00.000Z",
-      "all_day": false,
-      "url": "https://web.quartr.com/link/companies/4661/events/714456"
     }
   ]
 }
