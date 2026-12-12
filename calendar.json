@@ -495,24 +495,6 @@
       "end": "2026-11-12T22:30:00.000Z",
       "all_day": false,
       "url": "https://web.quartr.com/link/companies/4639/events/731525"
-    },
-    {
-      "id": "673446",
-      "title": "Viscom - Q3 2026",
-      "date": "2026-11-12",
-      "start": "2026-11-12T09:00:00.000Z",
-      "end": "2026-11-12T10:00:00.000Z",
-      "all_day": false,
-      "url": "https://web.quartr.com/link/companies/16572/events/673446"
-    },
-    {
-      "id": "733790",
-      "title": "Getac  - Q3 2026",
-      "date": "2026-11-12",
-      "start": "2026-11-12T00:00:00.000Z",
-      "end": null,
-      "all_day": true,
-      "url": "https://web.quartr.com/link/companies/15496/events/733790/report?rp=1"
     }
   ]
 }
