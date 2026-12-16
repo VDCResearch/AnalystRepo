@@ -56,6 +56,15 @@
       "url": "https://web.quartr.com/link/companies/3691/events/831860/report?rp=1"
     },
     {
+      "id": "839005",
+      "title": "Basler - Q1 2027",
+      "date": "2027-05-05",
+      "start": "2027-05-05T12:00:00.000Z",
+      "end": "2027-05-05T13:00:00.000Z",
+      "all_day": false,
+      "url": "https://web.quartr.com/link/companies/13270/events/839005"
+    },
+    {
       "id": "786387",
       "title": "Mildef Group - Q1 2027",
       "date": "2027-04-27",
@@ -86,10 +95,10 @@
       "id": "790123",
       "title": "Basler - Q4 2026",
       "date": "2027-03-31",
-      "start": "2027-03-31T00:00:00.000Z",
-      "end": null,
-      "all_day": true,
-      "url": "https://web.quartr.com/link/companies/13270/events/790123/report?rp=1"
+      "start": "2027-03-31T12:00:00.000Z",
+      "end": "2027-03-31T13:00:00.000Z",
+      "all_day": false,
+      "url": "https://web.quartr.com/link/companies/13270/events/790123"
     },
     {
       "id": "801182",
@@ -477,15 +486,6 @@
       "end": null,
       "all_day": true,
       "url": "https://web.quartr.com/link/companies/20365/events/737055/report?rp=1"
-    },
-    {
-      "id": "734448",
-      "title": "Solum  - Q3 2026",
-      "date": "2026-11-16",
-      "start": "2026-11-16T00:00:00.000Z",
-      "end": null,
-      "all_day": true,
-      "url": "https://web.quartr.com/link/companies/16192/events/734448/report?rp=1"
     }
   ]
 }
