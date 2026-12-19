@@ -326,6 +326,15 @@
       "url": "https://web.quartr.com/link/companies/4661/events/786163/report?rp=1"
     },
     {
+      "id": "784562",
+      "title": "DENSO - Q3 2027",
+      "date": "2027-02-02",
+      "start": "2027-02-02T02:20:00.000Z",
+      "end": "2027-02-02T03:20:00.000Z",
+      "all_day": false,
+      "url": "https://web.quartr.com/link/companies/15601/events/784562/report?rp=1"
+    },
+    {
       "id": "766353",
       "title": "Alphabet - Q4 2026",
       "date": "2027-02-02",
@@ -360,15 +369,6 @@
       "end": null,
       "all_day": true,
       "url": "https://web.quartr.com/link/companies/4502/events/792899/report?rp=1"
-    },
-    {
-      "id": "784562",
-      "title": "DENSO - Q3 2027",
-      "date": "2027-02-01",
-      "start": "2027-02-01T00:00:00.000Z",
-      "end": null,
-      "all_day": true,
-      "url": "https://web.quartr.com/link/companies/15601/events/784562/report?rp=1"
     },
     {
       "id": "790365",
