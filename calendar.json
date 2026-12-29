@@ -2,6 +2,15 @@
   "source": "quartr",
   "events": [
     {
+      "id": "855581",
+      "title": "Mildef Group - Q3 2027",
+      "date": "2027-10-26",
+      "start": "2027-10-26T08:00:00.000Z",
+      "end": "2027-10-26T09:00:00.000Z",
+      "all_day": false,
+      "url": "https://web.quartr.com/link/companies/4073/events/855581"
+    },
+    {
       "id": "753368",
       "title": "Atlas Copco Group - Q3 2027",
       "date": "2027-10-21",
@@ -9,6 +18,15 @@
       "end": null,
       "all_day": true,
       "url": "https://web.quartr.com/link/companies/4769/events/753368/report?rp=1"
+    },
+    {
+      "id": "855580",
+      "title": "Mildef Group - Q2 2027",
+      "date": "2027-07-16",
+      "start": "2027-07-16T08:00:00.000Z",
+      "end": "2027-07-16T09:00:00.000Z",
+      "all_day": false,
+      "url": "https://web.quartr.com/link/companies/4073/events/855580"
     },
     {
       "id": "753360",
@@ -59,10 +77,10 @@
       "id": "786387",
       "title": "Mildef Group - Q1 2027",
       "date": "2027-04-27",
-      "start": "2027-04-27T00:00:00.000Z",
-      "end": null,
-      "all_day": true,
-      "url": "https://web.quartr.com/link/companies/4073/events/786387/report?rp=1"
+      "start": "2027-04-27T08:00:00.000Z",
+      "end": "2027-04-27T09:00:00.000Z",
+      "all_day": false,
+      "url": "https://web.quartr.com/link/companies/4073/events/786387"
     },
     {
       "id": "780806",
